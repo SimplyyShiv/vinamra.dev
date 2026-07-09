@@ -740,7 +740,7 @@ section {
 }
 
 .project-tag {
-  font-size: 0.7rem;
+  font-size: 0.55rem;
   font-weight: 700;
   text-transform: uppercase;
   color: var(--accent-orange);

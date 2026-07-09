@@ -13,20 +13,14 @@
 
 <body>
 
-  <!-- ==========================================================================
-       GENJUTSU WARNING BANNER
-       ========================================================================== -->
   <div id="genjutsu-banner">
     ⚡ WARNING: GENJUTSU ACTIVE // TSUKUYOMI REALM INITIATED ⚡
   </div>
 
-  <!-- Screen Flash for Sharingan Activation -->
   <div id="screen-flash"></div>
 
-  <!-- Full-Screen Interactive Canvas for Chakra Embers -->
   <canvas id="chakra-canvas"></canvas>
 
-  <!-- Global SVG Defs for Sharingan Gradients -->
   <svg style="display: none;">
     <defs>
       <radialGradient id="sharingan-grad" cx="50%" cy="50%" r="50%">
@@ -39,37 +33,19 @@
 
   <div class="main-content">
 
-    <!-- ==========================================================================
-         PRE-LOADER (Ninja Sharingan Zoom Transition)
-         ========================================================================== -->
     <div id="loader">
       <div class="loader-container">
-        <!-- Spinning Sharingan SVG -->
         <svg class="sharingan-svg" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <radialGradient id="sharingan-grad" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" style="stop-color:#800000; stop-opacity: 1;" />
-              <stop offset="50%" style="stop-color:#b30000; stop-opacity: 1;" />
-              <stop offset="100%" style="stop-color:#0d0d0d; stop-opacity: 1;" />
-            </radialGradient>
-          </defs>
-          <!-- Iris -->
           <circle cx="150" cy="150" r="142" fill="url(#sharingan-grad)" stroke="#000" stroke-width="8" />
-          <!-- Tomoe / Blades (Connected Mangekyou pattern) -->
           <path fill="#000"
             d="M 177.6,10.7 C 135,68.4 155.4,100.7 179.8,118.5 C 260.9,160.6 274.8,214.5 255.9,244.9 C 237.3,191.9 198,172.4 158.5,194.9 C 86.9,238.6 40.7,231.2 15.7,196.6 C 58.2,203.1 109.1,193.5 107.9,128.3 C 109.5,97.6 111.5,16.6 177.6,10.7 z" />
-          <!-- Pupil -->
           <circle cx="150" cy="150" r="22" fill="#000" />
-          <!-- Inner Red Pupil Accent -->
           <circle cx="150" cy="150" r="8" fill="#ff0f0f" />
         </svg>
         <div class="loader-text" id="loader-status">Loading Chakra...</div>
       </div>
     </div>
 
-    <!-- ==========================================================================
-         NAVIGATION BAR
-         ========================================================================== -->
     <header class="navbar" id="navbar">
       <a href="#" class="nav-logo">
         <div class="eye-wrap">
@@ -84,7 +60,6 @@
         <span class="logo-desktop">Vinamra.dev</span><span class="logo-mobile">V</span>
       </a>
 
-      <!-- Mobile Menu Button -->
       <div class="menu-btn" id="menuBtn">
         <span></span>
         <span></span>
@@ -99,13 +74,8 @@
       </ul>
     </header>
 
-    <!-- ==========================================================================
-         HERO SECTION (🍃 Antigravity Chakra Entrance)
-         ========================================================================== -->
     <section class="hero" id="home">
-      <!-- Floating Embers and Konoha Leaves (CSS & JS Parallax) -->
       <div class="chakra-container">
-        <!-- Embers -->
         <div class="ember float-slow parallax-bg" style="top: 15%; left: 8%; width: 25px; height: 25px;"
           data-speed="0.8"></div>
         <div class="ember float-medium parallax-bg" style="top: 40%; left: 85%; width: 35px; height: 35px;"
@@ -114,7 +84,6 @@
           data-speed="1.5"></div>
         <div class="ember float-slow parallax-bg" style="top: 65%; left: 75%; width: 30px; height: 30px;"
           data-speed="0.6"></div>
-        <!-- Leaves -->
         <div class="konoha-leaf float-slow parallax-bg" style="top: 25%; left: 18%;" data-speed="1" data-rotation="35">
         </div>
         <div class="konoha-leaf float-medium parallax-bg" style="top: 55%; left: 68%;" data-speed="0.9"
@@ -140,13 +109,11 @@
         </div>
       </div>
 
-      <!-- Right Column: Spinning Sharingan Portal Animation -->
       <div class="hero-right">
         <div class="portal-container parallax-card" data-speed="0.7" id="hero-portal">
           <div class="portal-ring ring-outer"></div>
           <div class="portal-ring ring-inner"></div>
 
-          <!-- Giant Sharingan inside portal -->
           <svg class="portal-sharingan eye-svg" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
             <circle cx="150" cy="150" r="142" fill="url(#sharingan-grad)" stroke="#000" stroke-width="8" />
             <path fill="#000"
@@ -162,9 +129,6 @@
       </a>
     </section>
 
-    <!-- ==========================================================================
-         PROJECTS SECTION (📜 Scroll of Seals - Glassmorphism Grid)
-         ========================================================================== -->
     <section id="projects">
       <div class="section-header">
         <span class="section-subtitle">📜 Shinobi Arsenal</span>
@@ -172,7 +136,6 @@
       </div>
 
       <div class="projects-grid">
-        <!-- Project 1 -->
         <div class="tilt-wrap float-slow">
           <div class="project-card parallax-card" data-speed="0.8">
             <div>
@@ -205,7 +168,6 @@
           </div>
         </div>
 
-        <!-- Project 2 -->
         <div class="tilt-wrap float-medium">
           <div class="project-card parallax-card" data-speed="1.2">
             <div>
@@ -238,7 +200,6 @@
           </div>
         </div>
 
-        <!-- Project 3 -->
         <div class="tilt-wrap float-fast">
           <div class="project-card parallax-card" data-speed="1.4">
             <div>
@@ -273,9 +234,6 @@
       </div>
     </section>
 
-    <!-- ==========================================================================
-         MISSIONS DEPLOYED (Experience & Hackathons)
-         ========================================================================== -->
     <section id="missions">
       <div class="section-header">
         <span class="section-subtitle">🏢 Missions Deployed</span>
@@ -283,7 +241,28 @@
       </div>
 
       <div class="projects-grid">
-        <!-- Hackathon Mission -->
+        <div class="tilt-wrap float-fast">
+          <div class="project-card glass-card floating-element" data-speed="1.4">
+            <div>
+              <div class="project-header-meta">
+                <span class="project-tag">Landing Page</span>
+                <span class="project-rank">A-Rank Mission</span>
+              </div>
+              <h3 class="project-title">Sky Face Cafe & Restaurant — Premium Landing Page</h3>
+              <p class="project-desc">
+                A high-performance, responsive single-page web application engineered to drive direct restaurant
+                bookings via WhatsApp. Features a futuristic glassmorphic dark interface with gravity-defying animation
+                patterns.
+              </p>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://skyfacecafe.netlify.app/" target="_blank">
+                💻 Front-end Jutsu
+              </a>
+            </div>
+          </div>
+        </div>
+
         <div class="tilt-wrap float-slow">
           <div class="project-card glass-card floating-element" data-speed="0.8">
             <div>
@@ -305,7 +284,6 @@
           </div>
         </div>
 
-        <!-- Web Dev Mission -->
         <div class="tilt-wrap float-medium">
           <div class="project-card glass-card floating-element" data-speed="1.2">
             <div>
@@ -326,7 +304,6 @@
           </div>
         </div>
 
-        <!-- UI/UX Design Mission -->
         <div class="tilt-wrap float-fast">
           <div class="project-card glass-card floating-element" data-speed="1.4">
             <div>
@@ -349,12 +326,8 @@
       </div>
     </section>
 
-    <!-- ==========================================================================
-         ABOUT SECTION (🥷 Shinobi Dossier - Hand Signs)
-         ========================================================================== -->
     <section id="about">
       <div class="about-container">
-        <!-- Portrait Image Frame (Dynamic 3D Tilt) -->
         <div class="portrait-wrap float-slow">
           <div class="portrait-frame" id="dossier-portrait">
             <img src="vinamra_portrait.jpg" alt="Vinamra Kumar Srivastava Portrait" class="portrait-img">
@@ -387,7 +360,6 @@
         </div>
       </div>
 
-      <!-- Skills Sub-Section -->
       <div id="skills" style="margin-top: 8rem;">
         <div class="section-header">
           <span class="section-subtitle">🥷 Adept Jutsu</span>
@@ -395,7 +367,6 @@
         </div>
 
         <div class="skills-grid">
-          <!-- Skill 1: HTML -->
           <div class="tilt-wrap float-slow">
             <div class="skill-card" data-speed="0.8">
               <div class="skill-icon-wrap">
@@ -409,7 +380,6 @@
             </div>
           </div>
 
-          <!-- Skill 2: CSS -->
           <div class="tilt-wrap float-medium">
             <div class="skill-card" data-speed="1.2">
               <div class="skill-icon-wrap">
@@ -423,7 +393,6 @@
             </div>
           </div>
 
-          <!-- Skill 3: JS -->
           <div class="tilt-wrap float-fast">
             <div class="skill-card" data-speed="1.5">
               <div class="skill-icon-wrap">
@@ -437,7 +406,6 @@
             </div>
           </div>
 
-          <!-- Skill 4: PHP -->
           <div class="tilt-wrap float-slow">
             <div class="skill-card" data-speed="0.7">
               <div class="skill-icon-wrap">
@@ -451,7 +419,6 @@
             </div>
           </div>
 
-          <!-- Skill 5: MySQL -->
           <div class="tilt-wrap float-medium">
             <div class="skill-card" data-speed="1.1">
               <div class="skill-icon-wrap">
@@ -465,7 +432,6 @@
             </div>
           </div>
 
-          <!-- Skill 6: Git & GitHub -->
           <div class="tilt-wrap float-fast">
             <div class="skill-card" data-speed="1.4">
               <div class="skill-icon-wrap">
@@ -479,7 +445,6 @@
             </div>
           </div>
 
-          <!-- Skill 7: Bootstrap & Tailwind -->
           <div class="tilt-wrap float-slow">
             <div class="skill-card" data-speed="0.9">
               <div class="skill-icon-wrap">
@@ -496,10 +461,6 @@
       </div>
     </section>
 
-
-    <!-- ==========================================================================
-         THE SHINOBI ACADEMY (Education & Background)
-         ========================================================================== -->
     <section id="academy">
       <div class="section-header">
         <span class="section-subtitle">🎓 The Shinobi Academy</span>
@@ -507,7 +468,6 @@
       </div>
 
       <div class="projects-grid">
-        <!-- Card 1: Academic Foundation -->
         <div class="tilt-wrap float-slow">
           <div class="project-card glass-card floating-element" data-speed="0.8">
             <div>
@@ -525,7 +485,6 @@
           </div>
         </div>
 
-        <!-- Card 2: Specializations -->
         <div class="tilt-wrap float-medium">
           <div class="project-card glass-card floating-element" data-speed="1.1">
             <div>
@@ -545,9 +504,6 @@
       </div>
     </section>
 
-    <!-- ==========================================================================
-         CONTACT SECTION (📜 Summoning Scroll - Kuchiyose no Jutsu)
-         ========================================================================== -->
     <section id="contact">
       <div class="section-header">
         <span class="section-subtitle">📜 Kuchiyose no Jutsu</span>
@@ -566,7 +522,7 @@
               </div>
               <div class="contact-meta">
                 <label>Chakra Transmit (Email)</label>
-                <a href="mailto:vinamra.41418@up.gov.in">vinamra.434@gmail.com</a>
+                <a href="mailto:vinamra.434@gmail.com">vinamra.434@gmail.com</a>
               </div>
             </div>
 
@@ -598,8 +554,9 @@
 
             <div>
               <label
-                style="display:block; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.15em; color:var(--text-dim); margin-bottom: 0.8rem;">Project
-                Scrolls & Sources</label>
+                style="display:block; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.15em; color:var(--text-dim); margin-bottom: 0.8rem;">
+                Project Scrolls & Sources
+              </label>
               <div class="social-links">
                 <a href="https://github.com" target="_blank" class="social-btn">
                   <svg viewBox="0 0 24 24">
@@ -623,11 +580,10 @@
             </div>
           </div>
 
-          <!-- Note: To make this form work, get a free access key from https://web3forms.com/ and replace YOUR_ACCESS_KEY_HERE -->
           <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
             <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
             <input type="hidden" name="subject" value="New Message from Shinobi Portfolio">
-            
+
             <div class="form-group">
               <input type="text" name="name" placeholder="Identity Name" class="form-control" required>
             </div>
@@ -643,9 +599,6 @@
       </div>
     </section>
 
-    <!-- ==========================================================================
-         FOOTER
-         ========================================================================== -->
     <footer>
       <div class="footer-content">
         <div class="footer-logo-row">
@@ -669,7 +622,7 @@
           Weaving chakra patterns in the shadow of the leaves. Engineered for performance, designed for absolute
           perception.
         </p>
-        
+
         <div class="footer-copyright">
           © 2026 Vinamra Kumar Srivastava. All rights reserved.
         </div>
@@ -677,7 +630,6 @@
     </footer>
 
   </div>
-
   <script src="script.js"></script>
 </body>
 
